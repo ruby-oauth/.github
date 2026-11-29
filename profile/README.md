@@ -7,6 +7,10 @@
 [![Ruby Users Forum][ruby-forum-img]][ruby-forum]
 [![Live Chat on Discord][discord-img]][discord]
 
+<!-- kettle-sponsors:shields:start -->
+<a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/healthsherpa.svg" alt="sponsor: HealthSherpa"></a> <a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/microsoft.svg" alt="compute: Microsoft"></a> <a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/serpapi.svg" alt="sponsor: SerpApi"></a> <a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/alpha-omega.svg" alt="sponsor: Alpha-Omega"></a> <a href="#corporate-sponsorship"><img src="https://logos.galtzo.com/assets/images/sponsors/shield/sonar-tidelift.svg" alt="sponsor: Sonar (Tidelift)"></a>
+<!-- kettle-sponsors:shields:end -->
+
 Ruby OAuth maintains OAuth protocol libraries for Ruby and the small supporting gems that keep those libraries easier to test, document, and operate.
 
 For support, security-adjacent coordination, and contributor questions, use [Ruby Users Forum][ruby-forum] or [Discord][discord].
@@ -20,6 +24,14 @@ coordination. Discord is available for live coordination.
 
 Support Ruby OAuth through [Open Collective][fund],
 [GitHub Sponsors][spon], or [Liberapay][liberapay].
+
+### Corporate Sponsorship
+
+<!-- kettle-sponsors:cards:start -->
+<a href="https://healthsherpa.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/healthsherpa.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/healthsherpa.svg" align="top" alt="Sponsor: HealthSherpa - GitHub Sponsors"></picture></a> <a href="https://opensource.microsoft.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/microsoft.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/microsoft.svg" align="top" alt="Sponsor: Microsoft - Azure compute resources &amp; Copilot Max"></picture></a> <a href="https://serpapi.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/serpapi.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/serpapi.svg" align="top" alt="Sponsor: SerpApi - ruby-oauth org"></picture></a> <a href="https://alpha-omega.dev"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/alpha-omega.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/alpha-omega.svg" align="top" alt="Sponsor: Alpha-Omega - ruby-oauth/oauth2"></picture></a> <a href="https://www.sonarsource.com"><picture><source media="(max-width: 600px)" srcset="https://logos.galtzo.com/assets/images/sponsors/phone/sonar-tidelift.svg"><img src="https://logos.galtzo.com/assets/images/sponsors/sonar-tidelift.svg" align="top" alt="Sponsor: Sonar (Tidelift) - oauth, oauth2, snaky_hash, version_gem · via Tidelift"></picture></a>
+<!-- kettle-sponsors:cards:end -->
+
+## Projects
 
 | Gem | Description | Downloads | Current CI | Docs | Funding |
 |-----|-------------|-----------|------------|------|---------|
