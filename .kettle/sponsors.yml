@@ -36,5 +36,6 @@ sponsors:
     kind: financial
   - name: Sonar (Tidelift)
     target_href: https://www.sonarsource.com
+    until: "2026-12-31"
     description: oauth, oauth2, snaky_hash, version_gem · via Tidelift
     kind: financial
