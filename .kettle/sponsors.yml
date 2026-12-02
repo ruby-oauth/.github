@@ -22,7 +22,7 @@ sponsors:
     target_href: https://github.com
     since: "2026-12-01"
     description: Copilot Max
-    kind: compute
+    kind: services
   - name: SerpApi
     target_href: https://serpapi.com
     since: "2026-08"
