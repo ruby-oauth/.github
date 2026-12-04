@@ -39,3 +39,8 @@ sponsors:
     until: "2026-12-31"
     description: oauth, oauth2, snaky_hash, version_gem · via Tidelift
     kind: financial
+    only:
+      - oauth
+      - oauth2
+      - snaky_hash
+      - version_gem
