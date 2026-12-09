@@ -1,0 +1,58 @@
+family:
+  name: ruby-oauth
+  mode: sibling_repos
+
+
+template:
+  local_env:
+    STRUCTUREDMERGE_DEV: "{{config_root}}/../structuredmerge/ruby/gems"
+    STRUCTUREDMERGE_CORE_DEV: "{{config_root}}/../structuredmerge/structuredmerge"
+    KETTLE_DEV_DEV: "{{config_root}}/../kettle-dev"
+  normalize_lockfiles: true
+  normalize_lockfiles_command: bundle update nomono && bundle lock --add-checksums
+
+members:
+  roots:
+    - version_gem
+    - anonymous_loader
+    - auth-sanitizer
+    - oauth-tty
+    - snaky_hash
+    - oauth
+    - oauth2
+    - oauth2-mcp
+    - warden_oauth
+  order:
+    mode: dependency
+    hints:
+      - version_gem
+      - anonymous_loader
+      - auth-sanitizer
+      - oauth-tty
+      - snaky_hash
+      - oauth
+      - oauth2
+      - oauth2-mcp
+      - warden_oauth
+
+release:
+  graph_contract: registry_only
+  branch_target_graph_contract: branch_terminal
+  # Runtime graph: version_gem is the root; anonymous_loader / auth-sanitizer /
+  # snaky_hash dev-depend on anonymous_loader while it runtime-depends on
+  # version_gem, so the inferred order cycles — these waves break it.
+  waves:
+    - [version_gem]
+    - [anonymous_loader, auth-sanitizer, snaky_hash]
+    - [oauth-tty]
+    - [oauth, oauth2]
+    - [oauth2-mcp, warden_oauth]
+  normalize_lockfiles: true
+  normalize_lockfiles_command: bundle update nomono && bundle lock --add-checksums
+  member_target_branches:
+    oauth2:
+      - 1-4-stable
+
+pre_release:
+  image_url_skip_patterns:
+    - https://img.shields.io/*
