@@ -1,6 +1,7 @@
 family:
   name: ruby-oauth
   mode: sibling_repos
+  local_path_env: RUBY_OAUTH_DEV
 
 
 template:
