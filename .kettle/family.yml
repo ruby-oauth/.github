@@ -53,6 +53,7 @@ release:
   member_target_branches:
     oauth2:
       - 1-4-stable
+      - main
 
 pre_release:
   image_url_skip_patterns:
